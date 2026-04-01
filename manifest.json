@@ -1,13 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "Edge Tab Catcher",
-  "version": "1.0.0",
-  "description": "Export all open tabs with their URLs, titles, and descriptions to a Markdown file",
+  "name": "Tab Catcher",
+  "version": "2.0.0",
+  "description": "Export selected tabs, windows, or tab groups to a Markdown file",
   "permissions": [
     "tabs",
     "activeTab",
     "scripting",
-    "downloads"
+    "downloads",
+    "tabGroups"
   ],
   "action": {
     "default_popup": "popup.html",
@@ -21,6 +22,12 @@
     "16": "icon16.png",
     "48": "icon48.png",
     "128": "icon128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tabcatcher@tabcatcher",
+      "strict_min_version": "109.0"
+    }
   },
   "author": "Your Name",
   "homepage_url": "https://github.com/yourusername/tab-exporter"
